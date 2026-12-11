@@ -8,7 +8,7 @@
 		"@commitlint/cli": "^20.5.3",
 		"@commitlint/config-conventional": "^20.5.3",
 		"@sapphire/prettier-config": "^2.0.0",
-		"cz-conventional-changelog": "^3.3.0",
+		"cz-conventional-changelog": "^6.1.3",
 		"lint-staged": "^16.4.0",
 		"prettier": "^3.10.2"
 	},
